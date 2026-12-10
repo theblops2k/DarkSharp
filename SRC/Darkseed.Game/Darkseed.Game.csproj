@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Darkseed.Game</RootNamespace>
+    <AssemblyName>darkseed</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>Resources\darkseed.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="8.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Darkseed.Core\Darkseed.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Icono de la ventana (el del .exe lo pone ApplicationIcon). -->
+    <EmbeddedResource Include="Resources\darkseed.png"
+                      LogicalName="Darkseed.Game.darkseed.png" />
+    <!-- config.cfg va junto al ejecutable (Debug y Juego/). -->
+    <None Update="config.cfg" CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

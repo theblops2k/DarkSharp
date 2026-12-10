@@ -1,0 +1,51 @@
+# Transiciones entre areas (FUN_1e10_74b9, lineas 366-506 descompiladas).
+# Regla del motor: la entrada en un area del cuarto actual (box del area con
+# Flags == direccion del jugador) produce la transicion from -> area.Room.
+# Antes de cambiar de cuarto se evalua esta tabla; la primera regla que cumpla
+# gana. Acciones:
+#   block  = no se entra (si data != "-" muestra ese texto)
+#   load   = carga el nsp y arranca la animacion en el hueco indicado y NO
+#            cambia de cuarto (mirror, beamer, opendoor, stairs...)
+#   teleport = mueve al jugador a (x,y) antes de cargar el cuarto
+# from/to = id de area (campo Room); "-1" = cualquiera. Las condiciones son
+# variables del motor: `oNN` = _objectVar[NN] (la base real en DS es 0x7DC4,
+# asi 7DF0 -> o22, 7E60 -> o78, 7ED6 -> o137...), "story" = hora > 64800 s
+# (18:00, texto 936) y "autoBed" = `_player->_isAutoWalkingToBed` (el jugador
+# camina solo a la cama; darkseed.cpp:754).
+# from	to	flag	op	valor	accion	dato	nota
+64	64	-	-	-	block	703	mirar la puerta de ROOM64
+67	0	-	-	-	block	902	ROOM67
+59	-1	o190	<	2	block	-	ROOM59: falta el objeto
+61	13	o22	<	3	block	-	ROOM61 area 13
+7	38	o137	=	0	block	-	ROOM7: el espejo aun no
+46	60	o57	=	1	block	-	ROOM46 area 60
+7	38	o57	=	1	block	-	ROOM7 area 38 (variante)
+13	31	o23	!=	1	block	-	ROOM13 area 31
+2	0	o78	!=	2	block	-	ROOM0: la puerta a ROOM2 aun no
+0	2	o78	!=	2	block	-	vuelta a la puerta de ROOM2
+32	13	o23	!=	1	block	-	ROOM32 area 13
+13	32	o23	!=	1	block	-	ROOM13 area 32
+39	46	o117	=	0	block	-	ROOM39 area 46
+3	9	o59	!=	2	block	-	ROOM3 area 9
+9	3	o59	!=	2	block	-	ROOM9 area 3
+11	15	story	=	1	block	936	guion activo
+11	16	story	=	1	block	936	guion activo
+12	17	story	=	1	block	936	guion activo
+11	15	o52	=	1	block	437	ya se ha visto la escena
+11	16	o52	=	1	block	437	ya se ha visto la escena
+12	17	o52	=	1	block	437	ya se ha visto la escena
+14	35	o99	!=	1	block	937	ROOM14 area 35
+40	41	o59	!=	2	block	775	ROOM40 area 41
+44	43	o78	!=	2	block	775	ROOM44 area 43
+7	38	-	-	-	load	mirror.nsp:0x1b:0	espejo de ROOM7
+41	44	-	-	-	load	beamer.nsp:0x39:0	proyector
+44	41	-	-	-	load	beamer.nsp:0x39:0	proyector
+10	6	autoBed	=	0	load	rm10strs.nsp:0x35:0	ROOM10 area 6
+38	7	-	-	-	load	darkin.nsp:0x29:0	ROOM38 area 7
+11	15	-	-	-	load	rm11strs.nsp:0x37:0	ROOM11 area 15
+6	10	-	-	-	load	opendoor.nsp:0x0e:0	puerta que se abre
+11	16	-	-	-	load	opendoor.nsp:0x0e:0	puerta que se abre
+12	17	-	-	-	load	opendoor.nsp:0x0e:0	puerta que se abre
+33	34	-	-	-	load	opendoor.nsp:0x19:0	puerta que se abre
+6	5	-	-	-	load	stairs.nsp:0x06:1	escalera (jugador a 350,176)
+5	6	-	-	-	load	stairs.nsp:0x07:3	escalera (jugador a 466,195)

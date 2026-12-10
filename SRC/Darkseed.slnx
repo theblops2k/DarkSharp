@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Darkseed.Cli/Darkseed.Cli.csproj" />
+  <Project Path="Darkseed.Core/Darkseed.Core.csproj" />
+  <Project Path="Darkseed.Game/Darkseed.Game.csproj" />
+</Solution>

@@ -1,0 +1,18 @@
+# Interacciones por sala (id = campo `dest` del conector tipo 0).
+# `texto_ini`/`texto_fin` son el bloque completo de TOSTEXT.BIN del objeto.
+# Cada accion no usa el inicio del bloque, sino una tabla de 199 entradas de
+# TOS.EXE (DGROUP 2e47): mirar -> 0x274D (eyeDescriptionsTbl), mano -> 0x25BF
+# (handDescriptionsTbl), cuerda -> 0x11BA (ropeTextTbl), martillo -> 0x1348
+# (specialHammerTextTbl); el resto de objetos de inventario tiene su propia
+# tabla (0x00A0..0x102C, 0x2B01..0x2FAB). 0x12E2 NO es una tabla: es
+# ropeTextTbl[148] (0x11BA + 2*148).
+# -1 = el objeto no tiene cadena de texto.
+# sala	id	nombre	texto_ini	texto_fin	sprite.nsp	nota
+0	123	bed	117	137		"cama" (bloque 117..137; mirar=117, mano=118, cuerda=121, martillo=130)
+0	124	artwork	259	270		"cuadro de la pared" (mirar=259, mano=260, cuerda=261)
+0	125	carpet	63	78		"alfombra" (mirar=63, mano=64, cuerda=65)
+0	78	secret door 2	-1	-1		sin texto (mirar=0, mano=0, cuerda=999)
+0	129	bed bottom	136	137		"bajo la cama" (mirar=136, mano=137)
+1	100	coat	139	160		"trenchcoat" (mirar=0, mano=0, cuerda=144)
+1	128	bed	161	164		"cama sin usar" (mirar=161, mano=162)
+1	198	bed bottom	163	164		"bajo la cama" (mirar=163, mano=164)

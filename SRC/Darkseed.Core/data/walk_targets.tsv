@@ -1,0 +1,122 @@
+# Punto al que camina el jugador al hacer clic en un area y direccion que
+# toma al llegar. Extraido de FUN_1e10_74b9: tabla por id de area
+# (X en 0x349F, Y en 0x362D, direccion en 0x36F4) mas los casos especiales.
+# Las filas especiales van primero; la primera que cumpla gana y si no
+# queda ninguna se usa la tabla estatica. id = objeto del conector o campo
+# Room del area. La columna room es 0x90CC, la SALA actual (no el area de
+# entrada); -1 = vale para cualquier sala. Las dos condiciones
+# (flag/op/valor y flag2/op2/valor2) tienen que cumplirse; 7DF0
+# es o22 y 77F6/77F8 / 7DA2 son el raton y el modo (ver StateCondition).
+# id	room	flag	op	valor	x	y	dir	nota	flag2	op2	valor2
+142	2	-	-	-	347	0xbd	0	desde la sala 2
+53	15	-	-	-	369	0xd8	0	desde la sala 15
+114	-1	77f6	<	321	169	0xb2	3	77f6 < 0x141
+114	-1	77f6	>=	321	362	0xc6	1	77f6 >= 0x141
+189	-1	-	-	-	405	0xd0	1	
+64	30	-	-	-	405	0xd0	1	desde la sala 30
+50	-1	-	-	-	228	0xd3	3	
+85	-1	-	-	-	228	0xd3	3	
+163	-1	-	-	-	228	0xd3	3	
+164	-1	-	-	-	228	0xd3	3	
+165	-1	-	-	-	228	0xd3	3	
+166	-1	-	-	-	228	0xd3	3	
+167	-1	-	-	-	228	0xd3	3	
+168	-1	-	-	-	228	0xd3	3	
+51	-1	-	-	-	380	0xd3	1	
+187	-1	-	-	-	380	0xd3	1	
+116	-1	7da2	=	19	285	0xe9	1	
+137	-1	7da2	=	27	354	0xaf	1	
+137	-1	-	-	-	409	0xad	1	
+112	-1	-	-	-	464	0xbf	1	
+111	-1	-	-	-	464	0xbf	1	
+138	-1	-	-	-	292	0xd0	1	
+7	-1	-	-	-	292	0xd0	1	
+152	-1	-	-	-	292	0xd0	1	
+22	-1	7df0	<	2	437	0xcb	1	baul en 0/1 (1e10:7959)
+22	-1	7df0	=	2	437	0xc4	1	baul en 2 (TOS.EXE 1e10:798c = 0x1b5; ScummVM pone 427)
+22	-1	7df0	>	2	394	0xaf	1	baul en 3
+42	-1	7df0	<	2	437	0xcb	1	cerradura, baul en 0/1
+42	-1	7df0	=	2	437	0xc4	1	cerradura, baul en 2 (0x1b5, no 427)
+42	-1	7df0	>	2	394	0xaf	1	cerradura, baul en 3
+35	-1	7df0	<	2	437	0xcb	1	reloj: solo con el baul sin mover	77f8	>	40
+102	-1	7da2	=	2	331	0xc3	0	mano y o23 != 0	7df2	!=	0
+78	2	-	-	-	152	0xef	3	desde la sala 2
+78	-1	-	-	-	497	0xdc	1	
+59	3	-	-	-	145	0xef	3	desde la sala 3
+59	-1	-	-	-	520	0xe5	1	
+104	-1	-	-	-	ax+30	0xce	3	x = area.X + 0x1e
+105	-1	-	-	-	ax+30	0xce	3	x = area.X + 0x1e
+106	-1	-	-	-	ax+30	0xce	3	x = area.X + 0x1e
+107	-1	-	-	-	ax+30	0xce	3	x = area.X + 0x1e
+108	-1	-	-	-	ax+30	0xce	3	x = area.X + 0x1e
+19	-1	-	-	-	0x0d4	0xd7	1	-
+23	-1	-	-	-	0x0fd	0xcf	0	-
+28	-1	-	-	-	0x1d0	0xd8	1	-
+30	-1	-	-	-	0x195	0xaa	1	-
+31	-1	-	-	-	0x145	0xe1	0	-
+32	-1	-	-	-	0x145	0xe1	0	-
+33	-1	-	-	-	0x145	0xe1	0	-
+35	-1	-	-	-	0x1f9	0xc8	1	-
+44	-1	-	-	-	0x1e9	0xd5	0	-
+46	-1	-	-	-	0x154	0xd4	0	-
+47	-1	-	-	-	0x12c	0xb7	3	-
+48	-1	-	-	-	0x154	0xd9	1	-
+52	-1	-	-	-	0x0da	0xc6	0	-
+55	-1	-	-	-	0x187	0xd3	0	-
+57	-1	-	-	-	0x134	0xb8	1	-
+61	-1	-	-	-	0x1e4	0xaa	0	-
+66	-1	-	-	-	0x120	0xcd	0	-
+67	-1	-	-	-	0x120	0xcd	0	-
+68	-1	-	-	-	0x120	0xcd	0	-
+77	-1	-	-	-	0x1b5	0xdf	1	-
+80	-1	-	-	-	0x1b5	0xd2	3	-
+87	-1	-	-	-	0x152	0xb6	3	-
+88	-1	-	-	-	0x1e0	0xdf	3	-
+89	-1	-	-	-	0x09f	0xbc	3	-
+90	-1	-	-	-	0x13c	0xa2	3	-
+91	-1	-	-	-	0x183	0xa0	3	-
+92	-1	-	-	-	0x186	0xa1	1	-
+93	-1	-	-	-	0x1d2	0xaa	1	-
+94	-1	-	-	-	0x0da	0xdd	3	-
+95	-1	-	-	-	0x14b	0xcd	3	-
+96	-1	-	-	-	0x13c	0xd1	3	-
+97	-1	-	-	-	0x0e6	0xd8	3	-
+98	-1	-	-	-	0x15a	0xe2	1	-
+100	-1	-	-	-	0x099	0xd7	3	-
+101	-1	-	-	-	0x216	0xd5	0	-
+103	-1	-	-	-	0x09c	0xaa	0	-
+110	-1	-	-	-	0x129	0xc5	0	-
+114	-1	-	-	-	0x000	0x00	3	-
+117	-1	-	-	-	0x1c9	0xbd	1	-
+118	-1	-	-	-	0x147	0xb4	0	-
+123	-1	-	-	-	0x0df	0xbe	3	-
+127	-1	-	-	-	0x1dd	0xdb	1	-
+130	-1	-	-	-	0x0ca	0xee	3	-
+133	-1	-	-	-	0x0dd	0xc5	0	-
+134	-1	-	-	-	0x1d0	0xd9	1	-
+135	-1	-	-	-	0x171	0xd8	0	-
+139	-1	-	-	-	0x0b3	0xcc	3	-
+141	-1	-	-	-	0x08e	0xd8	1	-
+143	-1	-	-	-	0x09c	0xb6	0	-
+144	-1	-	-	-	0x125	0xc6	0	-
+145	-1	-	-	-	0x167	0xc8	0	-
+147	-1	-	-	-	0x104	0xd3	0	-
+148	-1	-	-	-	0x1cf	0xba	1	-
+149	-1	-	-	-	0x10d	0xd2	0	-
+150	-1	-	-	-	0x0d0	0xd2	0	-
+151	-1	-	-	-	0x09c	0xaa	0	-
+156	-1	-	-	-	0x0fb	0xe1	0	-
+158	-1	-	-	-	0x165	0xd6	0	-
+160	-1	-	-	-	0x1ac	0xe0	0	-
+162	-1	-	-	-	0x165	0xab	0	-
+170	-1	-	-	-	0x0d2	0xe8	3	-
+171	-1	-	-	-	0x0f4	0xb9	3	-
+172	-1	-	-	-	0x0d4	0xd7	3	-
+173	-1	-	-	-	0x0ca	0xcf	3	-
+174	-1	-	-	-	0x15c	0xb2	3	-
+175	-1	-	-	-	0x000	0x00	0	-
+180	-1	-	-	-	0x185	0xbf	0	-
+190	-1	-	-	-	0x1d1	0xbc	1	-
+194	-1	-	-	-	0x1ca	0xec	1	-
+196	-1	-	-	-	0x0d2	0xe8	3	-
+197	-1	-	-	-	0x104	0xd3	0	-

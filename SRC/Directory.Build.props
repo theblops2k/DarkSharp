@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Las descargas de NuGet se quedan dentro del proyecto (TMP/nuget). -->
+    <RestorePackagesPath>$(MSBuildThisFileDirectory)..\TMP\nuget\</RestorePackagesPath>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>

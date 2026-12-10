@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Darkseed.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="data\interactions.tsv" />
+    <EmbeddedResource Include="data\room_rules.tsv" />
+    <EmbeddedResource Include="data\door_rules.tsv" />
+    <EmbeddedResource Include="data\walk_targets.tsv" />
+    <EmbeddedResource Include="data\usecode_hand.tsv" />
+    <EmbeddedResource Include="data\usecode_look.tsv" />
+    <EmbeddedResource Include="data\item_responses.tsv" />
+    <EmbeddedResource Include="data\langtext_en.tsv" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,53 @@
+# Reglas de interaccion extraidas de FUN_1e10_74b9 (areas) y FUN_1e10_417b
+# (objetos de inventario, area_id = -2) con Capstone.
+# sala	area_id	flag	op	valor	accion	dato	nota	pos	direccion
+# --- textos con condiciones de sala -----------------------------------------
+64	64	-	-	-	text	703	ROOM64, area 64	-	-
+67	0	-	-	-	text	902	ROOM67, area 0	-	-
+11	15	story	!	-	text	936	ROOM11 area 15 (guion activo)	-	-
+11	16	story	!	-	text	936	ROOM11 area 16	-	-
+12	17	story	!	-	text	936	ROOM12 area 17	-	-
+11	15	o52	=	1	text	437	ROOM11 area 15	-	-
+11	16	o52	=	1	text	437	ROOM11 area 16	-	-
+12	17	o52	=	1	text	437	ROOM12 area 17	-	-
+14	35	7e8a	!=	1	text	937	ROOM14 area 35	-	-
+40	41	7e3a	!=	2	text	775	ROOM40 area 41	-	-
+44	43	7e60	!=	2	text	775	ROOM44 area 43	-	-
+-1	-1	-	-	-	default	938	"nada aqui" (si no hay otra regla)	-	-
+# --- interacciones desactivadas ---------------------------------------------
+0	2	7e60	!=	2	disable	-	ROOM0: la puerta a ROOM2 aun no	-	-
+2	0	7e60	!=	2	disable	-	ROOM2: vuelta a ROOM0 bloqueada	-	-
+59	-1	7f40	<	2	disable	-	ROOM59	-	-
+61	13	7df0	<	3	disable	-	ROOM61 area 13	-	-
+7	38	7ed6	=	0	disable	-	ROOM7: el espejo aun no	-	-
+46	60	7e36	=	1	disable	-	ROOM46 area 60	-	-
+13	31	7df2	!=	1	disable	-	ROOM13 area 31	-	-
+32	13	7df2	!=	1	disable	-	ROOM32 area 13	-	-
+13	32	7df2	!=	1	disable	-	ROOM13 area 32	-	-
+39	46	7eae	=	0	disable	-	ROOM39 area 46	-	-
+3	9	7e3a	!=	2	disable	-	ROOM3 area 9	-	-
+9	3	7e3a	!=	2	disable	-	ROOM9 area 3	-	-
+# --- cargas de conjuntos de sprites (nsp:tipo:slot) ---------------------------
+7	38	-	-	-	load	mirror.nsp:0x1b:0	espejo de ROOM7	-	-
+7	38	789e	=	38	load	mirror.nsp:0x1b:0	"mirarse en el espejo"	-	-
+41	44	-	-	-	load	beamer.nsp:0x39:0	proyector	-	-
+44	41	-	-	-	load	beamer.nsp:0x39:0	proyector	-	-
+10	6	5c22	=	0	load	rm10strs.nsp:0x35:0	ROOM10 area 6	-	-
+38	7	-	-	-	load	darkin.nsp:0x29:0	ROOM38 area 7	-	-
+11	15	-	-	-	load	rm11strs.nsp:0x37:0	ROOM11 area 15	-	-
+17	-1	-	-	-	load	opendoor.nsp:0x0e:0	puerta que se abre	-	-
+34	-1	-	-	-	load	opendoor.nsp:0x19:0	puerta que se abre	-	-
+# 5<->6 no son reglas de sala: son puertas (74b9:81d9 y 74b9:8268 exigen
+# sala + destino + jugador en (466,195) para 5->6) y viven en door_rules.tsv.
+0	-1	intro	=	1	load	bedsleep.nsp:0x05:1	intro del dormitorio	-	-
+30	-1	-	-	-	load	copcard.nsp:0x00:0	ROOM30 (con el objeto "money")	-	-
+# --- objetos de inventario (1e10_417b, area_id = -(id+100)) -----------------
+31	-108	-	-	-	text	910	"money" en ROOM31	-	-
+31	-109	-	-	-	text	910	"newspaper" en ROOM31	-	-
+-1	-100	599a	=	0	text	907	"hand" mirando a la derecha	-	3
+-1	-102	-	-	-	text	908	"hand"	-	-
+32	-104	5cee	=	2	text	909	"Ctrl" en ROOM32	-	-
+10	-100	72d0	=	1	text	933	ROOM10 con 72d0=1	-	-
+60	-100	72d0	=	1	text	933	ROOM60 con 72d0=1	-	-
+61	-100	72d0	=	1	text	933	ROOM61 con 72d0=1	-	-
+-1	-100	9286	=	53	text	934	jugador en (322,226)	322,226	-

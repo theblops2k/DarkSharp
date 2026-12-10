@@ -1,0 +1,42 @@
+kI18N_CarKeysIgnitionText	You see the car keys in the ignition.
+kI18N_YouSeeIronBarsText	You see the iron bars of your cell.
+kI18N_YouSeeDelbertText	You see Delbert, not much to look at.
+kI18N_YouSeeTheClerkText	You see the clerk.
+kI18N_YouSeeTheOpenGloveBoxText	You see the open glove box.
+kI18N_youSeeTheText	You see the %s.
+kI18N_TheCopsIgnoreYourDemandsText	The cops ignore your demands for attention.
+kI18N_ThePhoneIsRingingText	The phone is ringing.
+kI18N_TheDoorbellIsRingingText	The doorbell is ringing.
+kI18N_ChooseAnItemBeforeText	Choose an item before giving clerk more money.
+kI18N_YouTouchDelbertText	You touch Delbert...
+kI18N_YouTouchTheColdIronBarsText	You touch the cold iron bars.
+kI18N_TheSergeantSaysNiceGunText	The sergeant says 'Nice gun eh? It's a Browning'
+kI18N_YouTurnOnTheMusicText	You turn on the music.
+kI18N_YouTurnOffTheMusicText	You turn off the music.
+kI18N_YouTouchTheOrnateSignalText	You touch the surface of the ornate sigil.
+kI18N_ThisSentryCannotBeStoppedWithText	This sentry cannot be stopped with a %s.
+kI18N_HasNoEffectOnTheAlienTubesText	The %s has no effect on the alien tubes.
+kI18N_YouIncinerateTheText	You incinerate the %s inside the power nexus!.
+kI18N_HasNoEffectOnTheAlienMonstrosityText	The %s has no effect on this alien monstrosity.
+kI18N_cutTheWiresText	The %s is not strong enough to cut the cables.\nPerhaps if you had some wire cutters?
+kI18N_NoEffectOnTheProtectedAncientText	The %s has no effect on the protected ancient.
+kI18N_YouHideTheObjectUnderThePillowText	You hide the %s under the pillow.
+kI18N_DontPutTheObjectInTheTrunkText	Don't put the %s in the trunk, you'll forget it.
+kI18N_TheCarWontStartWithTheText	The car won't start with the %s.
+kI18N_IfYouPutTheObjectInTheTrunkText	If you put the %s in the trunk, you'll forget it.
+kI18N_TheObjectIsYoursYouHaventLostItText	The %s is yours, you haven't lost it.
+kI18N_notAGoodPlaceToHideTheText	Not a good place to hide the %s.
+kI18N_youTryToPutTheObjectInsideButTheDoorWontOpenText	You try to put the %s inside, but the door won't open
+kI18N_theKitchenIsNoPlaceToKeepTheText	The kitchen is no place to keep the %s.
+kI18N_youllForgetTheObjectHereText	You'll forget the %s here.
+kI18N_youdRatherHaveTheObjectWithYouText	You'd rather have the %s with you.
+kI18N_theObjectHasNoEffectText	The %s has no effect.
+kI18N_thisIsNotAGoodPlaceForTheText	This is not a good place for the %s.
+kI18N_youSeeAReflectionOfTheText	You see a reflection of the %s.
+kI18N_youDontWantToLeaveTheObjectUnderTheBedText	You don't want to leave the %s under the bed.
+kI18N_genResponse0_usingTheObjectOnTheObjectItMustBeYourHeadachesText	Using the %s on the %s doesn't make any sense, it must be your headaches!
+kI18N_genResponse1_theObjectWillDoNothingToTheText	The %s will do nothing to the %s.
+kI18N_genResponse2_theObjectDoesntHaveAnyEffectOnTheText	The %s doesn't have any effect on the %s.
+kI18N_genResponse3_theObjectHasNothingToDoWithTheText	The %s has nothing to do with %s.
+kI18N_genResponse4_areYouFeelingAlrightText	Are you feeling alright?
+kI18N_blankText	
